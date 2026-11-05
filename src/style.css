@@ -1,0 +1,134 @@
+@import 'tailwindcss';
+
+/* Dark mode follows the data-theme attribute set in index.html / the toggle */
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+/* Color tokens — light by default, overridden for dark below.
+   Flat colors only; glass surfaces are translucent panels over the background. */
+:root {
+  --c-bg: #faf5f6;
+  --c-ink: #2b1a24;
+  --c-muted: #76626d;
+  --c-line: rgb(43 26 36 / 0.08);
+  --c-accent: #b83c6b;
+  --c-on-accent: #ffffff;
+  --c-accent-soft: rgb(184 60 107 / 0.09);
+  --c-success: #15803d;
+  --c-glass: rgb(255 255 255 / 0.55);
+  --c-glass-strong: rgb(255 255 255 / 0.78);
+  --c-glass-border: rgb(255 255 255 / 0.85);
+  --c-glass-shadow: 0 1px 0 rgb(255 255 255 / 0.7) inset, 0 10px 40px -16px rgb(90 30 60 / 0.16);
+  color-scheme: light;
+}
+[data-theme='dark'] {
+  --c-bg: #140e12;
+  --c-ink: #f6eef2;
+  --c-muted: #b39fa9;
+  --c-line: rgb(255 255 255 / 0.08);
+  --c-accent: #f08fb3;
+  --c-on-accent: #2b0f1d;
+  --c-accent-soft: rgb(240 143 179 / 0.13);
+  --c-success: #4ade80;
+  --c-glass: rgb(255 255 255 / 0.04);
+  --c-glass-strong: rgb(32 22 28 / 0.75);
+  --c-glass-border: rgb(255 255 255 / 0.09);
+  --c-glass-shadow: 0 1px 0 rgb(255 255 255 / 0.06) inset, 0 16px 48px -20px rgb(0 0 0 / 0.7);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--c-bg);
+  --color-surface: var(--c-glass);
+  --color-surface-strong: var(--c-glass-strong);
+  --color-ink: var(--c-ink);
+  --color-muted: var(--c-muted);
+  --color-line: var(--c-line);
+  --color-glass-border: var(--c-glass-border);
+  --color-accent: var(--c-accent);
+  --color-on-accent: var(--c-on-accent);
+  --color-accent-soft: var(--c-accent-soft);
+  --color-success: var(--c-success);
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 96px;
+  }
+  body {
+    @apply bg-bg text-ink font-sans antialiased transition-colors duration-300;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply tracking-tight;
+  }
+  ::selection {
+    @apply bg-accent text-on-accent;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-accent rounded-md;
+  }
+}
+
+@utility container-page {
+  @apply mx-auto w-full max-w-6xl px-4 sm:px-6;
+}
+/* Frosted glass panel */
+@utility glass {
+  @apply border border-glass-border bg-surface shadow-(--c-glass-shadow) backdrop-blur-xl backdrop-saturate-150;
+}
+@utility card {
+  @apply glass rounded-3xl;
+}
+@utility btn {
+  @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-full border border-transparent px-5 py-3 text-[15px] leading-none font-semibold transition duration-200 hover:-translate-y-0.5;
+}
+@utility btn-primary {
+  @apply btn bg-accent text-on-accent hover:brightness-110;
+}
+@utility btn-ghost {
+  @apply btn glass text-ink hover:text-accent;
+}
+@utility tag {
+  @apply rounded-full bg-accent-soft px-3 py-1 text-[12.5px] font-semibold text-accent;
+}
+@utility eyebrow {
+  @apply inline-flex items-center gap-2 rounded-full border border-glass-border bg-surface px-3 py-1 font-mono text-[12.5px] text-accent backdrop-blur-xl;
+}
+
+/* Scroll reveal (toggled by the v-reveal directive) */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+@keyframes ping-soft {
+  0% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--c-success) 60%, transparent);
+  }
+  70% {
+    box-shadow: 0 0 0 8px transparent;
+  }
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+  }
+}
