@@ -13,6 +13,8 @@
   --c-accent: #b83c6b;
   --c-on-accent: #ffffff;
   --c-accent-soft: rgb(184 60 107 / 0.09);
+  --c-portrait: #f2cfdc;
+  --c-glass-solid: rgb(255 255 255 / 0.88);
   --c-success: #15803d;
   --c-glass: rgb(255 255 255 / 0.55);
   --c-glass-strong: rgb(255 255 255 / 0.78);
@@ -28,6 +30,8 @@
   --c-accent: #f08fb3;
   --c-on-accent: #2b0f1d;
   --c-accent-soft: rgb(240 143 179 / 0.13);
+  --c-portrait: #4a2236;
+  --c-glass-solid: rgb(36 24 31 / 0.86);
   --c-success: #4ade80;
   --c-glass: rgb(255 255 255 / 0.04);
   --c-glass-strong: rgb(32 22 28 / 0.75);
@@ -47,6 +51,7 @@
   --color-accent: var(--c-accent);
   --color-on-accent: var(--c-on-accent);
   --color-accent-soft: var(--c-accent-soft);
+  --color-portrait: var(--c-portrait);
   --color-success: var(--c-success);
   --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
@@ -80,6 +85,11 @@
 /* Frosted glass panel */
 @utility glass {
   @apply border border-glass-border bg-surface shadow-(--c-glass-shadow) backdrop-blur-xl backdrop-saturate-150;
+}
+/* Glass for text that sits on top of a photo */
+@utility glass-solid {
+  @apply border border-glass-border shadow-(--c-glass-shadow) backdrop-blur-xl;
+  background-color: var(--c-glass-solid);
 }
 @utility card {
   @apply glass rounded-3xl;

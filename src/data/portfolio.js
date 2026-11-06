@@ -11,9 +11,8 @@ export const profile = {
   name: 'Miskah Alfiyyah Kulsum',
   shortName: 'Miskah',
   role: 'System Analyst · Technical Writer',
-  currentCompany: 'PT Perta Life Insurance',
   location: 'Tangerang, Indonesia',
-  photo: '/assets/myprofile.png',
+  photo: '/assets/myprofile-cutout.png',
   availability: 'Open to new opportunities',
   email: 'miskahalfiyyah12@gmail.com',
   cv: '/assets/CV_Miskah_Alfiyyah_Kulsum_System_Analyst.pdf',
@@ -26,12 +25,11 @@ export const profile = {
 }
 
 export const hero = {
-  headline: 'Hi, I’m Miskah Alfiyyah Kulsum.',
+  greeting: 'Hi, I’m',
   subheadline:
-    'I’m a System Analyst and Technical Writer with a developer’s background, working in life insurance. I turn business needs into specs that teams can build, test and sign off on.',
+    'I’m a System Analyst and Technical Writer with a developer’s background and 4+ years in life insurance. I turn business needs into specs that teams can build, test and sign off on.',
   primaryCta: { label: 'See my work', href: '#projects' },
   secondaryCta: { label: 'View CV', href: profile.cv },
-  scrollHint: 'Scroll to explore',
 }
 
 // TODO: angka-angka ini placeholder — ganti dengan data asli atau hapus item yang tidak relevan
@@ -69,11 +67,8 @@ export const experience = [
     company: 'PT Perta Life Insurance',
     role: 'Fullstack Developer, Acting as System Analyst',
     scope: 'System Analysis, UI/UX & Frontend, Documentation, ISO 27001',
-    period: 'Mar 2022 — Present',
-    current: true,
+    period: 'Mar 2022 — 2026',
     location: 'Jakarta, Indonesia',
-    summary:
-      'I analyse and document the internal systems behind life insurance and pension fund (DPLK) operations — the bridge between the business teams who use them and the developers who build them.',
     highlightGroups: [
       {
         title: 'System Analysis & Requirements',
@@ -92,7 +87,7 @@ export const experience = [
         ],
       },
       {
-        title: 'Documentation, ISO 27001 Compliance & Operations',
+        title: 'TechnicalDocumentation & ISO 27001',
         items: [
           'Prepared application-control evidence for ISO 27001 audit cycles for three consecutive years (2024–2026), acting as the go-to person for auditors on application controls.',
           'Maintained audit-ready SDLC documentation (system design, development, testing, implementation) across all systems delivered.',
