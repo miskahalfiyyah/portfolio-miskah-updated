@@ -63,35 +63,21 @@ export const services = [
 // Urutkan dari yang terbaru. `current: true` menampilkan badge "Current".
 export const experience = [
   {
-    // Jabatan dan periode mengikuti CV; fokus analisis ditulis di summary.
     company: 'PT Perta Life Insurance',
-    role: 'Fullstack Developer, Acting as System Analyst',
-    scope: 'System Analysis, UI/UX & Frontend, Documentation, ISO 27001',
+    role: 'Fullstack Developer',
+    scope: 'System Analysis, UI/UX & Frontend, Tech Documentation, ISO 27001',
     period: 'Mar 2022 — 2026',
     location: 'Jakarta, Indonesia',
     highlightGroups: [
       {
-        title: 'System Analysis & Requirements',
+        title: 'Key Contributions',
         items: [
-          'Delivered 9 business systems end-to-end as the sole analyst, including SLA, Portal Intranet, Risk Register, Procurement System, Siperdana, Dashboard Management, PLife Apps, and the PLife & DPLK landing pages, from requirement gathering to go-live.',
-          'Authored Functional (FSD) and Technical Specification Documents (TSD) that served as the single reference for developers, testers, and auditors; translated business needs into process flows, use cases, data requirements, and acceptance criteria.',
-          'Ran requirement sessions with business users and developers to resolve conflicting needs early, keeping scope and timeline under control from analysis to implementation.',
-          'Prepared test scenarios and testing documentation and supported User Acceptance Testing (UAT) with business users, closing defects before go-live.',
-        ],
-      },
-      {
-        title: 'UI/UX Design & Frontend Development',
-        items: [
-          'Designed wireframes and interactive prototypes in Figma and validated them with users before development, reducing rework during the build phase.',
-          'Built responsive Vue.js frontends integrated with REST APIs for all 9 systems above, so delivered screens matched the approved design and specification.',
-        ],
-      },
-      {
-        title: 'TechnicalDocumentation & ISO 27001',
-        items: [
-          'Prepared application-control evidence for ISO 27001 audit cycles for three consecutive years (2024–2026), acting as the go-to person for auditors on application controls.',
-          'Maintained audit-ready SDLC documentation (system design, development, testing, implementation) across all systems delivered.',
-          'Administered application access for 185 users across internal systems and acted as first-line application support, resolving production issues to keep business operations running.',
+          'Analyzed business requirements and translated them into functional specifications, system workflows, and technical documentation for insurance and internal IT applications, including PLI Core and TanyaIT.',
+          'Prepared and maintained Functional Specification Documents (FSD) and Technical Specification Documents (TSD) to support alignment between business stakeholders and technical teams.',
+          'Contributed to end-to-end delivery of eight applications and digital platforms: Portal Intranet, Risk Register, Procurement System, SLA, Siperdana, Dashboard Management, PLife Apps, and PLife & DPLK landing pages. Responsibilities covered analysis, UI/UX design, frontend development, documentation, testing, and go-live support.',
+          'Developed and maintained IT Standard Operating Procedures (SOPs), SDLC documentation, process flows, test documentation, API documentation, and release documentation.',
+          'Supported four ISO 27001 audit cycles by preparing and maintaining application-control documentation and audit evidence.',
+          'Managed application access for 185 users and handled production issues to support day-to-day application operations.',
         ],
       },
     ],
@@ -133,7 +119,7 @@ export const skills = [
   },
   {
     group: 'Documentation & Compliance',
-    items: ['Technical Documentation', 'Testing Documentation', 'ISO 27001 Audit Evidence', 'User Access Management'],
+    items: ['Technical Documentation', 'Testing Documentation', 'ISO 27001 Audit Evidence', 'User Access Management', 'Standard Operating Procedures (SOPs)'],
   },
   {
     group: 'UI/UX Design',
